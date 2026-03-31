@@ -1,0 +1,19 @@
+<app-footer></app-footer>
+{{name()}}
+<img [src]="catImgUrl"/>
+<button (click)="teste()">Click here</button>
+<input (change)="teste()"/>
+
+@if(value){
+    <h2>Valor é true</h2>
+} @else if(count() == 0){
+    <p>Ao clicar no botão, seu nome será mudado para gustavo</p>
+} @else{
+    <p>Ao clicar no botão, seu nome será mudado para Otniel</p>
+}
+
+@for(item of lista; track item){
+    <p>{{item}}</p>
+}@empty{
+    <p>Vazioo</p>
+}
